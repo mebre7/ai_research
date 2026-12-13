@@ -14,8 +14,10 @@ uv sync
 
 ## Contents
 
-- `1_Mathematics/1_simple_math_functionsn.ipynb` — an introductory notebook on plotting a linear function.
-- `src/ai_research/` — the Python package; its current command-line entry point prints a greeting.
+1. Mathematics
+2. PyTorch
+3. Neural Networks
+4. Transformers
 
 Open the notebook in Jupyter or VS Code to follow the example. Run the package entry point with:
 
